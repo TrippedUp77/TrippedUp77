@@ -8,14 +8,14 @@ Independent, early-stage developer focused on lightweight Windows software, real
 
 A lightweight, native Rust wallpaper engine for Windows 11. Designed to keep the desktop experience expressive without an unnecessarily heavy background application.
 
-**[Download stable v0.4.3](https://github.com/TrippedUp77/smiley.exe/releases/tag/v0.4.3)** · [Source code](https://github.com/TrippedUp77/smiley.exe) · [Benchmarks](https://github.com/TrippedUp77/smiley.exe/blob/main/BENCHMARK.md)
+**[Download stable v0.4.4](https://github.com/TrippedUp77/smiley.exe/releases/tag/v0.4.4)** · [Source code](https://github.com/TrippedUp77/smiley.exe) · [Benchmarks](https://github.com/TrippedUp77/smiley.exe/blob/main/BENCHMARK.md)
 
 - Native Rust and Win32 library and background host; WebView2 only when needed for HTML/WebGL wallpapers.
 - Supports native executable, video, still-image and web wallpapers, with Lively-compatible imports.
 - Built-in verified updates, side-by-side installation and rollback, plus a command-line diagnostics interface.
 - OLED-black terminal library with collapsible Explorer, Favorites, recency and compact grids; six selectable backgrounds and an optional original retro confirmation chime.
 - Three bundled native DX12 Favorites: Red Iris Raptor, DinoEye Amber and BlackHole Spectacle.
-- Stable v0.4.3 passed 57 standard Rust tests, four packaged starter checks, clean installation, upgrade and staged rollback; equivalent RC2 verified actual renderer recovery and audible confirmation.
+- Stable v0.4.4 passed 58 standard Rust tests, real high-DPI resize and preview checks, clean installation, upgrade and staged rollback; packaged starter checks passed. v0.4.3 runtime verification included audible confirmation and renderer recovery.
 
 ### Performance engineering
 
@@ -26,7 +26,7 @@ In a matched local test of the same native wallpaper, Smiley 0.4.0-rc.2 measured
 | Background engine | 14.05 MiB | 239.28 MiB |
 | Library open | 34.83 MiB | 618.82 MiB |
 
-These are historical, machine-specific engine-memory measurements, excluding the wallpaper renderer itself; they are not universal performance guarantees or new v0.4.3 measurements. [Methodology and limitations](https://github.com/TrippedUp77/smiley.exe/blob/main/BENCHMARK.md).
+These are historical, machine-specific engine-memory measurements, excluding the wallpaper renderer itself; they are not universal performance guarantees or new v0.4.4 measurements. [Methodology and limitations](https://github.com/TrippedUp77/smiley.exe/blob/main/BENCHMARK.md).
 
 ## Other projects
 
