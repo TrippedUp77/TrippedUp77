@@ -32,11 +32,26 @@ In a matched local test of the same native wallpaper, Smiley 0.4.0-rc.2 measured
 
 These are historical, machine-specific engine-memory measurements, excluding the wallpaper renderer itself; they are not universal performance guarantees or new v0.4.5 measurements. [Methodology and limitations](https://github.com/TrippedUp77/smiley.exe/blob/main/BENCHMARK.md).
 
-## Other projects
+## Other projects — direct downloads
 
-- [BlackHole_Spectacle](https://github.com/TrippedUp77/BlackHole_Spectacle) — 4K interactive black-hole wallpaper with a cinematic supernova effect, available in native Rust / DirectX 12 and optimized HTML / WebGL 2 ([stable v1.0.0](https://github.com/TrippedUp77/BlackHole_Spectacle/releases/tag/v1.0.0)).
-- [MechaEyeRed](https://github.com/TrippedUp77/MechaEyeRed) — interactive crimson ASCII cybernetic eye with a CRT containment-breach animation.
-- [DinoEye Wallpapers](https://github.com/TrippedUp77/DinoEye-Wallpapers) — interactive ASCII wallpapers for Lively, including Amber and Red Iris Raptor in HTML and [native Rust / DirectX 12](https://github.com/TrippedUp77/DinoEye-Wallpapers/releases/tag/v0.2.1-native-inputfix). Also includes a [Blood / OpenGL research preview](https://github.com/TrippedUp77/DinoEye-Wallpapers/releases/tag/v0.1.0-blood-research), an experimental port for reference rather than daily use.
+### [BlackHole_Spectacle](https://github.com/TrippedUp77/BlackHole_Spectacle)
+4K interactive black-hole wallpaper with a cinematic supernova effect.
+
+**[Download native DX12 ZIP](https://github.com/TrippedUp77/BlackHole_Spectacle/releases/download/v1.0.0/EventHorizon-Native-DX12-Lively.zip)** · **[Download HTML / WebGL2 ZIP](https://github.com/TrippedUp77/BlackHole_Spectacle/releases/download/v1.0.0/EventHorizon-HTML-Optimized-Lively.zip)** · [View stable v1.0.0 release](https://github.com/TrippedUp77/BlackHole_Spectacle/releases/tag/v1.0.0)
+
+### [MechaEyeRed](https://github.com/TrippedUp77/MechaEyeRed)
+Interactive crimson ASCII cybernetic eye with a CRT containment-breach animation.
+
+**[Download HTML / WebGL2 ZIP](https://github.com/TrippedUp77/MechaEyeRed/releases/download/MechaEyeRed-v1.0/MechaEyeRed.zip)** · [View release](https://github.com/TrippedUp77/MechaEyeRed/releases/tag/MechaEyeRed-v1.0)
+
+### [DinoEye Wallpapers](https://github.com/TrippedUp77/DinoEye-Wallpapers)
+Interactive ASCII eye wallpapers for Smiley and Lively.
+
+- **[Download Red Iris Raptor native DX12 ZIP](https://github.com/TrippedUp77/DinoEye-Wallpapers/releases/download/v0.2.1-native-inputfix/Red-Iris-Raptor-DX12-InputFix.zip)** · **[Download DinoEye Amber native DX12 ZIP](https://github.com/TrippedUp77/DinoEye-Wallpapers/releases/download/v0.2.1-native-inputfix/DinoEye-Amber-DX12-InputFix.zip)**
+- **[Download Crimson HTML ZIP](https://raw.githubusercontent.com/TrippedUp77/DinoEye-Wallpapers/main/releases/CrimsonDinoEye.zip)** · **[Download Amber HTML ZIP](https://raw.githubusercontent.com/TrippedUp77/DinoEye-Wallpapers/main/releases/ColoredDinoEye.zip)**
+- [View stable native release](https://github.com/TrippedUp77/DinoEye-Wallpapers/releases/tag/v0.2.1-native-inputfix) · [Experimental Blood research ZIP](https://github.com/TrippedUp77/DinoEye-Wallpapers/releases/download/v0.1.0-blood-research/Red-Iris-Raptor-Blood.zip) (research only, not daily use) · [Research release](https://github.com/TrippedUp77/DinoEye-Wallpapers/releases/tag/v0.1.0-blood-research)
+
+Import a wallpaper ZIP directly into Smiley or a compatible Lively installation; no manual extraction required.
 
 ## Languages & technologies
 
