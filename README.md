@@ -8,7 +8,11 @@ Independent, early-stage developer focused on lightweight Windows software, real
 
 A lightweight, native Rust wallpaper engine for Windows 11. Designed to keep the desktop experience expressive without an unnecessarily heavy background application.
 
-**[Download stable v0.4.5](https://github.com/TrippedUp77/smiley.exe/releases/tag/v0.4.5)** · [Source code](https://github.com/TrippedUp77/smiley.exe) · [Benchmarks](https://github.com/TrippedUp77/smiley.exe/blob/main/BENCHMARK.md)
+**[DOWNLOAD SMILEY — Windows installer (.exe)](https://github.com/TrippedUp77/smiley.exe/releases/latest/download/SmileySetup.exe)**
+
+**[Download portable ZIP (.zip)](https://github.com/TrippedUp77/smiley.exe/releases/latest/download/Smiley-win64.zip)** — extract and run `Smiley.exe` (v0.4.5 ZIP is under 20 MB).
+
+[View releases](https://github.com/TrippedUp77/smiley.exe/releases/latest) · [Source code](https://github.com/TrippedUp77/smiley.exe) · [Benchmarks](https://github.com/TrippedUp77/smiley.exe/blob/main/BENCHMARK.md)
 
 - Native Rust and Win32 library and background host; WebView2 only when needed for HTML/WebGL wallpapers.
 - Supports native executable, video, still-image and web wallpapers, with Lively-compatible imports.
